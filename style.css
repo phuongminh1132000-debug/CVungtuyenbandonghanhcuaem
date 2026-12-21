@@ -129,3 +129,24 @@ main{animation:letter-arrival .85s ease-out both}
  .brand{font-size:13px;line-height:1.2;gap:6px}
  .controls{flex:none}
 }
+
+/* Lá thư mở đầu */
+.letter-intro[hidden]{display:none}
+.letter-intro{position:fixed;inset:0;z-index:20;display:grid;place-items:center;padding:24px;background:#e9ede2;opacity:1;transition:opacity .65s ease;overflow:auto}
+.letter-card{width:min(100%,440px);background:#fbf8ef;border:1px solid #c7d5bb;border-radius:8px;padding:clamp(24px,6vw,42px);box-shadow:0 16px 48px #183c3620;text-align:center;transition:transform .65s ease}
+.letter-art{display:grid;place-items:center;height:132px;margin-bottom:12px}
+.letter-intro .envelope{position:relative;width:146px;height:90px;margin-top:24px;background:#d0dabc;border:1px solid #a9b99d;border-radius:4px;box-shadow:0 8px 16px #183c3620}
+.letter-intro .paper{position:absolute;left:17px;right:17px;top:-23px;height:78px;background:#fffdf5;border:1px solid #d6d9c7;border-radius:3px;padding:13px 15px}
+.letter-intro .paper i{display:block;height:2px;margin:0 0 6px;background:#c4cfba;border-radius:2px}
+.letter-intro .paper i:last-child{width:60%}
+.letter-intro .fold{position:absolute;inset:0;background:#c5d3b5;clip-path:polygon(0 0,50% 53%,100% 0,100% 100%,0 100%);border-radius:4px}
+.letter-intro .seal{position:absolute;left:calc(50% - 8px);top:calc(53% - 8px);width:16px;height:16px;border-radius:50%;background:#a68c53;border:2px solid #d8c28e}
+.letter-brand{font-size:14px;font-weight:700;color:var(--muted);margin-bottom:10px;overflow-wrap:anywhere}
+.letter-card h2{font:400 clamp(26px,6vw,34px)/1.2 var(--serif);margin:0 0 12px;letter-spacing:-.03em}
+.letter-card p{color:var(--muted);margin:0 0 22px}
+#open-letter{border:0;border-radius:4px;padding:12px 28px;background:var(--forest);color:white;font-weight:600}
+.letter-intro.leaving{opacity:0;pointer-events:none}
+.letter-intro.leaving .letter-card{transform:translateY(-10px) scale(.98)}
+body.letter-locked{overflow:hidden}
+body.letter-locked>header,body.letter-locked>main,body.letter-locked>nav{visibility:hidden}
+@media(prefers-reduced-motion:reduce){.letter-intro,.letter-card{transition:none}}
