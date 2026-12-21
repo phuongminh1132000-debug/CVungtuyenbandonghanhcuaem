@@ -1,0 +1,25 @@
+:root{font-family:Arial,'Segoe UI',sans-serif;color:#21332e;background:#e9ede2}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px}
+.auth{width:min(100%,440px);background:#fbf8ef;border:1px solid #c7d5bb;border-radius:8px;padding:clamp(24px,6vw,42px);box-shadow:0 16px 48px #183c3620;text-align:center}
+.letter-art{display:grid;place-items:center;height:132px;margin-bottom:12px}
+.envelope{position:relative;width:146px;height:90px;margin-top:24px;background:#d0dabc;border:1px solid #a9b99d;border-radius:4px;box-shadow:0 8px 16px #183c3620}
+.paper{position:absolute;left:17px;right:17px;top:-23px;height:78px;background:#fffdf5;border:1px solid #d6d9c7;border-radius:3px;padding:13px 15px}
+.paper i{display:block;height:2px;margin:0 0 6px;background:#c4cfba;border-radius:2px}
+.paper i:last-child{width:60%}
+.fold{position:absolute;inset:0;background:#c5d3b5;clip-path:polygon(0 0,50% 53%,100% 0,100% 100%,0 100%);border-radius:4px}
+.seal{position:absolute;left:calc(50% - 8px);top:calc(53% - 8px);width:16px;height:16px;border-radius:50%;background:#a68c53;border:2px solid #d8c28e}
+.brand{font-size:14px;font-weight:700;color:#53645c;margin-bottom:10px}
+h1{font-size:clamp(26px,6vw,34px);line-height:1.2;margin:0 0 12px}
+p{font-size:16px;line-height:1.6;color:#53645c;margin:0 0 22px}
+form{display:grid;gap:10px;text-align:left}
+label{font-size:15px;font-weight:600}
+input,button{font:inherit;border-radius:4px;padding:12px 14px}
+input{width:100%;border:1px solid #9ca99a;background:white;color:#21332e;margin-bottom:6px}
+button{border:0;background:#183c36;color:#fff;font-weight:600;cursor:pointer;margin-top:6px}
+input:focus-visible,button:focus-visible{outline:3px solid #a47927;outline-offset:3px}
+.error{color:#8b2727}
+.auth{transition:opacity .3s ease,transform .3s ease}
+.auth.leaving{opacity:0;transform:translateY(-8px) scale(.985);pointer-events:none}
+button:disabled{cursor:wait;opacity:.75}
+@media(prefers-reduced-motion:reduce){.auth{transition:none}.auth.leaving{transform:none}}

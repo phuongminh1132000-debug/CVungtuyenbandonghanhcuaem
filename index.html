@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183c36">
+  <meta name="description" content="Hồ sơ cá nhân và mong muốn tìm người đồng hành.">
+  <title>CVungtuyenbandonghanhcuaem</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="profile.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#trang-dau" aria-label="CVungtuyenbandonghanhcuaem, về đầu trang"><span class="brand-mark">P</span><span>CVungtuyenbandonghanhcuaem</span></a>
+    <nav aria-label="Điều hướng chính" class="desktop-nav">
+      <a href="#ho-so">Hồ sơ</a><a href="#hanh-trinh">Hành trình</a><a href="#quan-diem">Quan điểm</a><a href="#dong-hanh">Đồng hành</a>
+    </nav>
+    <div class="controls"><button id="music" type="button" aria-pressed="false"><span class="sound-icon" aria-hidden="true">♫</span><span id="music-label">Nhạc nền</span></button><form action="/logout" method="post"><button class="logout" type="submit">Đăng xuất</button></form><button id="menu" type="button" aria-expanded="false" aria-controls="mobile-nav">Menu</button></div>
+  </header>
+  <nav id="mobile-nav" aria-label="Điều hướng trên điện thoại" hidden><a href="#ho-so">Hồ sơ</a><a href="#hanh-trinh">Hành trình</a><a href="#quan-diem">Quan điểm</a><a href="#dong-hanh">Đồng hành</a></nav>
+  <main>
+    <section class="hero" id="trang-dau">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow light"><span class="rule"></span> HỒ SƠ CÁ NHÂN</p>
+          <h1 id="person-name">Phương Khánh Minh</h1>
+          <p class="hero-sub" id="intro">Tôi trân trọng sự chân thành, sống có định hướng và mong muốn xây dựng một mối quan hệ bền vững.</p>
+          <a class="primary" id="enter-profile" href="#ho-so">Vào hồ sơ</a>
+          <p class="sample-note" id="sample-note">Hồ sơ mẫu · Có thể thay bằng thông tin của bạn</p>
+          <audio id="background-audio" preload="none" loop></audio>
+          <p class="music-hint" id="music-status" role="status">Chưa thêm tệp nhạc nền.</p>
+        </div>
+        <figure class="art portrait">
+          <img src="portrait.jpg" alt="Ảnh chân dung đen trắng trong trang phục vest" width="941" height="1672">
+        </figure>
+      </div>
+    </section>
+    <div class="content">
+      <section id="ho-so" class="section"><div class="section-head"><p class="eyebrow"><span class="rule"></span> 01</p><h2>Hồ sơ cá nhân</h2></div><div id="personal" class="details"></div></section>
+      <section id="hanh-trinh" class="section"><div class="section-head"><p class="eyebrow"><span class="rule"></span> 02</p><h2>Học tập & hành trình sống</h2></div><div id="journey" class="journey"></div></section>
+      <section class="section" id="con-nguoi"><div class="section-head"><p class="eyebrow"><span class="rule"></span> 03</p><h2>Tính cách & sở thích</h2></div><div id="traits" class="grid"></div></section>
+      <section class="section" id="tai-chinh"><div class="section-head"><p class="eyebrow"><span class="rule"></span> 04</p><h2>Năng lực tài chính</h2></div><div id="finance" class="prose"></div></section>
+      <section class="section" id="quan-diem"><div class="section-head"><p class="eyebrow"><span class="rule"></span> 05</p><h2>Quan điểm tình yêu</h2></div><div id="values" class="grid"></div></section>
+      <section class="section" id="dong-hanh"><div class="section-head"><p class="eyebrow"><span class="rule"></span> 06</p><h2>Tìm người đồng hành</h2></div><div id="partner" class="grid"></div></section>
+      <section class="closing" id="doi-dieu-ve-anh"><p class="eyebrow light"><span class="rule"></span> LỜI GỬI</p><h2>Đôi điều về anh</h2><p id="closing-text"></p><a class="primary contact" href="https://www.facebook.com/phuongminh1132/" target="_blank" rel="noopener noreferrer">Kết nối qua Facebook</a></section>
+      <footer><span>CVungtuyenbandonghanhcuaem</span><a href="#trang-dau">Về đầu trang</a></footer>
+    </div>
+  </main>
+</body>
+</html>
